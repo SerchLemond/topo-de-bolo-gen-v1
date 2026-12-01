@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-build/
+
+# Geração do programa e do instalador (construir.bat)
+build/
+dist/
+saida_instalador/
+
+# Arquivos que o programa cria ao rodar
+registro_de_erros.txt
+autoteste.txt
+
+# Temas: só os de exemplo (formas genéricas) vão para o GitHub.
+# Temas reais (times, personagens) têm direitos autorais: ficam fora do repositório.
+temas/*
+!temas/*(exemplo)*/

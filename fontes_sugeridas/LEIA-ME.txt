@@ -1,0 +1,7 @@
+Fontes sugeridas (todas gratuitas, com licença que permite uso comercial: OFL ou Apache 2.0).
+
+Esta pasta NAO e lida pelo programa. Para usar uma fonte, copie o arquivo .ttf para a pasta "fontes"
+(e guarde o arquivo LICENCA-... correspondente junto). Ela passa a aparecer na lista de fontes.
+
+Todas foram testadas: tem acentos do portugues e cabem nas faixas. Confira a licenca no site do Google Fonts
+antes de distribuir qualquer coisa. Veja o README para mais detalhes.
