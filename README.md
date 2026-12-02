@@ -17,7 +17,7 @@ a partir de uma biblioteca de imagens organizada em pastas.
 Requisitos: **Python 3.10+** (Windows, Linux ou macOS).
 
 ```bash
-git clone https://github.com/SEU-USUARIO/topo-de-bolo.git
+git clone https://github.com/SerchLemond/topo-de-bolo-gen-v1.git
 cd topo-de-bolo
 pip install -r requirements.txt
 
