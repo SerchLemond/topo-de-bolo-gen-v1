@@ -92,11 +92,8 @@ só serve para ordenar e não aparece).
 `tema.json`:
 
     { "faixa_nome": "#C42B3A", "letra_nome": "#FFFFFF",
-      "faixa_saudacao": "#1F4FA8", "letra_saudacao": "#FFE14D",
-      "contorno_nome": "#1B1B1B" }
+      "faixa_saudacao": "#1F4FA8", "letra_saudacao": "#FFE14D" }
 
-`contorno_nome` e `contorno_saudacao` são opcionais: se existirem, as letras daquela faixa nascem com contorno
-nessa cor; sem eles, não há contorno.
 
 Regras para as imagens:
 
